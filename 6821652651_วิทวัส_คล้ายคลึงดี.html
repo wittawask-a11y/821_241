@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สมัครสมาชิก</title>
+</head>
+<body>
+    <h2>สมัครสมาชิก</h2>
+    <p><strong>ข้อมูลสมาชิก</strong><br>กรุณาระบุข้อมูลต่อไปนี้เพื่อสมัครสมาชิก:</p>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+    <!-- กล่องที่ 1: ข้อมูลบัญชี -->
+    <fieldset>
+      <legend>ข้อมูลบัญชี</legend>
+
+      <p>
+        <label for="email">*อีเมล:</label><br>
+        <input type="email" id="email" name="email" placeholder="อีเมล" required>
+      </p>
+
+      <p>
+        <label for="password">*รหัสผ่าน:</label><br>
+        <input type="password" id="password" name="password" placeholder="รหัสผ่าน" required>
+      </p>
+
+      <p>
+        <label for="confirm_password">*ยืนยันรหัสผ่าน:</label><br>
+        <input type="password" id="confirm_password" name="confirm_password" placeholder="ยืนยันรหัสผ่าน" required>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <!-- กล่องที่ 2: โปรไฟล์และชื่อแสดงผล -->
+    <fieldset>
+      <legend>รูปประจำตัว &amp; Display Name</legend>
+
+      <p>
+        <label for="avatar">รูปประจำตัว (กรุณาเลือกรูปประจำตัว)</label><br>
+        <input type="file" id="avatar" name="avatar" accept="image/*">
+      </p>
+
+      <p>
+        <label for="display_name">*Display Name (ไม่สามารถแก้ไขได้):</label><br>
+        <input type="text" id="display_name" name="display_name" maxlength="24" placeholder="Display Name" required>
+        <small>(สูงสุด 24 ตัวอักษร)</small>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <!-- กล่องที่ 3: ข้อมูลส่วนตัว -->
+    <fieldset>
+      <legend>ข้อมูลส่วนตัว</legend>
+
+      <p>
+        <label for="fname_th">*ชื่อ (ภาษาไทย):</label><br>
+        <input type="text" id="fname_th" name="fname_th" placeholder="ชื่อ (ภาษาไทย)" required>
+      </p>
+
+      <p>
+        <label for="lname_th">*สกุล (ภาษาไทย):</label><br>
+        <input type="text" id="lname_th" name="lname_th" placeholder="สกุล (ภาษาไทย)" required>
+      </p>
+
+      <p>
+        <label for="fname_en">*ชื่อ (ภาษาอังกฤษ):</label><br>
+        <input type="text" id="fname_en" name="fname_en" placeholder="ชื่อ (ภาษาอังกฤษ)" required>
+      </p>
+
+      <p>
+        <label for="lname_en">*สกุล (ภาษาอังกฤษ):</label><br>
+        <input type="text" id="lname_en" name="lname_en" placeholder="สกุล (ภาษาอังกฤษ)" required>
+      </p>
+
+      <p>
+        <label for="gender">*เพศ:</label><br>
+        <select id="gender" name="gender" required>
+          <option value="">เลือก</option>
+          <option value="male">ชาย</option>
+          <option value="female">หญิง</option>
+          <option value="other">อื่นๆ</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="birth_year">*ปีเกิด (ค.ศ.):</label><br>
+        <select id="birth_year" name="birth_year" required>
+          <option value="2006">2006</option>
+          <option value="2005">2005</option>
+          <option value="2004">2004</option>
+          <option value="2003">2003</option>
+          <option value="2002">2002</option>
+          <option value="2001">2001</option>
+          <option value="2000" selected>2000</option>
+          <option value="1999">1999</option>
+          <option value="1998">1998</option>
+          <option value="1997">1997</option>
+          <option value="1996">1996</option>
+          <option value="1995">1995</option>
+        </select>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <!-- กล่องที่ 4: ช่องทางติดต่อ -->
+    <fieldset>
+      <legend>ช่องทางติดต่อ</legend>
+
+      <p>
+        <label for="facebook">Facebook Link:</label><br>
+        <input type="url" id="facebook" name="facebook" placeholder="Facebook URL">
+      </p>
+
+      <p>
+        <label for="phone">*โทรศัพท์:</label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" placeholder="XXX-XXX-XXXX" required>
+      </p>
+    </fieldset>
+
+    <br>
+
+    <p>
+      <button type="submit">ยืนยัน, สมัครสมาชิก</button>
+      <button type="reset">ล้างข้อมูล</button>
+    </p>
+
+  </form>
+
+</body>
+</html>
